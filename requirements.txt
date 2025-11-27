@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+flask
+dotenv
+psycopg2-binary
+gunicorn
